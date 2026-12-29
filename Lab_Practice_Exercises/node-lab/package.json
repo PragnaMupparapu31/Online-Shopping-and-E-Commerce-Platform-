@@ -1,0 +1,1 @@
+{"name":"student-node-lab","private":true,"scripts":{"start":"node server.cjs"}}

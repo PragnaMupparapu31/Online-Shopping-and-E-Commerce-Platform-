@@ -1,0 +1,1 @@
+export const students=[{studentId:1,studentName:'Asha',department:'IT',marks:85},{studentId:2,studentName:'Ravi',department:'ECE',marks:72},{studentId:3,studentName:'Meera',department:'IT',marks:91},{studentId:4,studentName:'Dev',department:'CSE',marks:64},{studentId:5,studentName:'Neha',department:'ECE',marks:78}];

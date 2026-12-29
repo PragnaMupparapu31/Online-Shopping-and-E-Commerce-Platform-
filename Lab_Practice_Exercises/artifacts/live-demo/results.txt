@@ -1,0 +1,11 @@
+PASS Student created through gateway and persisted to MySQL
+PASS Direct and gateway student responses match
+PASS Course created through gateway
+PASS Kafka registration event created a notification
+PASS Kafka consumer created a marks record
+PASS Feign retrieved the course
+PASS Circuit breaker returned fallback after course shutdown
+PASS Circuit breaker entered OPEN state
+PASS Circuit breaker returned to CLOSED state
+PASS Circuit breaker recovered after course restart
+Demo student ID: 1; course ID: 1

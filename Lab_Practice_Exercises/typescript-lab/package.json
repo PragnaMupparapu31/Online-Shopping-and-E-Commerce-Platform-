@@ -1,0 +1,1 @@
+{"name":"student-typescript-lab","private":true,"scripts":{"build":"tsc","start":"node dist/main.js"},"devDependencies":{"typescript":"^5.7.2"}}

@@ -1,0 +1,3 @@
+body{font:16px system-ui;margin:0;color:#18304a;background:#f5f8fb}header,footer{background:#173453;color:white;padding:1.2rem}nav{display:flex;gap:1rem;flex-wrap:wrap}nav a{color:white}main{max-width:850px;margin:auto;padding:1.5rem}article,form{background:white;border:1px solid #ccd8e3;border-radius:8px;padding:1rem;margin:.7rem 0}label{display:block;margin:.5rem 0}input,button{padding:.5rem;margin:.2rem}button{cursor:pointer}footer{margin-top:2rem}
+
+.route-view{animation:appear .2s ease-in}@keyframes appear{from{opacity:.5}to{opacity:1}}

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 720" role="img" aria-labelledby="title desc">
+ <title id="title">Student Management system architecture</title>
+ <desc id="desc">React and Angular clients call the student API or gateway. The gateway discovers student, course and marks services. Student events flow through Kafka to marks.</desc>
+ <defs>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0 0 L9 3 L0 6 Z" fill="#476780"/></marker>
+  <style>
+   .box{fill:#fff;stroke:#9cb4c7;stroke-width:1.5;rx:12}
+   .service{fill:#eaf4ff;stroke:#5593c3;stroke-width:1.7;rx:12}
+   .data{fill:#e6f5ec;stroke:#5b9b76;stroke-width:1.5;rx:12}
+   .line{fill:none;stroke:#476780;stroke-width:2;marker-end:url(#arrow)}
+   .dash{stroke-dasharray:7 5}
+   .label{font:600 17px system-ui,sans-serif;fill:#173453;text-anchor:middle}
+   .small{font:13px system-ui,sans-serif;fill:#46627a;text-anchor:middle}
+   .edge{font:12px system-ui,sans-serif;fill:#476780;paint-order:stroke;stroke:#f4f8fc;stroke-width:5}
+  </style>
+ </defs>
+ <rect width="1100" height="720" fill="#f4f8fc"/>
+ <text x="40" y="42" font-family="system-ui,sans-serif" font-size="25" font-weight="700" fill="#173453">Student Management architecture</text>
+ <rect class="box" x="365" y="65" width="370" height="62"/>
+ <text class="label" x="550" y="91">React / Angular clients</text><text class="small" x="550" y="112">Development proxies</text>
+ <path class="line" d="M550 127 V171"/>
+ <rect class="service" x="405" y="171" width="290" height="62"/>
+ <text class="label" x="550" y="198">API Gateway</text><text class="small" x="550" y="218">Port 8080</text>
+ <rect class="box" x="830" y="171" width="220" height="62"/>
+ <text class="label" x="940" y="198">Eureka</text><text class="small" x="940" y="218">Port 8761</text>
+ <path class="line dash" d="M695 202 H830"/>
+ <path class="line" d="M550 233 V265 H205 V315"/>
+ <path class="line" d="M550 233 V315"/>
+ <path class="line" d="M550 265 H895 V315"/>
+ <rect class="service" x="70" y="315" width="270" height="70"/>
+ <text class="label" x="205" y="344">Student Service</text><text class="small" x="205" y="366">Port 8081</text>
+ <rect class="service" x="415" y="315" width="270" height="70"/>
+ <text class="label" x="550" y="344">Course Service</text><text class="small" x="550" y="366">Port 8082</text>
+ <rect class="service" x="760" y="315" width="270" height="70"/>
+ <text class="label" x="895" y="344">Marks Service</text><text class="small" x="895" y="366">Port 8083</text>
+ <path class="line dash" d="M340 350 H415"/><text class="edge" x="347" y="340">Feign</text>
+ <path class="line" d="M205 385 V510"/><path class="line" d="M550 385 V510"/><path class="line" d="M895 385 V510"/>
+ <rect class="data" x="70" y="510" width="270" height="62"/><text class="label" x="205" y="536">studentdb</text><text class="small" x="205" y="556">MySQL or H2</text>
+ <rect class="data" x="415" y="510" width="270" height="62"/><text class="label" x="550" y="536">coursedb</text><text class="small" x="550" y="556">MySQL or H2</text>
+ <rect class="data" x="760" y="510" width="270" height="62"/><text class="label" x="895" y="536">marksdb</text><text class="small" x="895" y="556">MySQL or H2</text>
+ <path class="line" d="M70 350 H40 V641 H415"/>
+ <rect class="box" x="415" y="610" width="270" height="62"/><text class="label" x="550" y="636">Kafka</text><text class="small" x="550" y="655">student-events</text>
+ <path class="line" d="M685 641 H1060 V350 H1030"/>
+ <text class="edge" x="175" y="632">Registration event</text><text class="edge" x="810" y="632">Consume</text>
+</svg>
